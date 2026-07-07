@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dustyn Optimizer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#090d15;
+color:#fff;
+}
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(10,12,20,.95);
+backdrop-filter:blur(10px);
+z-index:1000;
+border-bottom:1px solid rgba(255,255,255,.05);
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#420099;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+margin-left:30px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#420099;
+}
+
+.btn{
+padding:14px 28px;
+background:linear-gradient(180deg,#420099,#420099);
+border-radius:12px;
+text-decoration:none;
+font-weight:600;
+color:#fff;
+box-shadow:0 0 25px rgba(0,140,255,.35);
+transition:.3s;
+display:inline-block;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+box-shadow:0 0 40px rgba(45, 0, 168, 0.55);
+}
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:0 10%;
+background:
+radial-gradient(circle at top,#1d4ed840,transparent 50%),
+#090d15;
+}
+
+.hero h1{
+font-size:65px;
+line-height:1.2;
+margin-bottom:20px;
+}
+
+.hero span{
+color:#420099;
+}
+
+.hero p{
+max-width:850px;
+margin:auto;
+font-size:20px;
+color:#cfcfcf;
+margin-bottom:40px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+padding:80px 8%;
+}
+
+.card{
+background:#101722;
+border:1px solid rgba(255,255,255,.08);
+border-radius:18px;
+padding:35px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+border-color:#420099;
+}
+
+.card h3{
+margin-bottom:15px;
+font-size:24px;
+color:#420099;
+}
+
+.card p{
+color:#c8c8c8;
+}
+
+.cta{
+padding:100px 10%;
+text-align:center;
+}
+
+.cta h2{
+font-size:48px;
+margin-bottom:20px;
+}
+
+.cta p{
+color:#cfcfcf;
+font-size:20px;
+margin-bottom:40px;
+}
+
+footer{
+padding:35px;
+text-align:center;
+border-top:1px solid rgba(255,255,255,.05);
+color:#888;
+margin-top:50px;
+}
+
+.numero{
+color:#420099;
+font-weight:bold;
+font-size:22px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Dustyn Optimizer</div>
+
+<nav>
+<a href="#inicio">Início</a>
+<a href="#vantagens">Vantagens</a>
+<a href="#contato">Contato</a>
+<a class="btn"
+href="https://wa.me/5513974263247?text=Olá!%20Gostaria%20de%20fazer%20um%20orçamento."
+target="_blank">
+Fazer Orçamento
+</a>
+
+</nav>
+
+</header>
+
+<section class="hero" id="inicio">
+
+<div>
+
+<h1>Transforme o desempenho do seu <span>PC</span></h1>
+
+<p>
+Com uma otimização profissional você reduz travamentos, melhora FPS,
+acelera o Windows e deixa seu computador pronto para qualquer jogo ou trabalho.
+</p>
+
+<a class="btn"
+href="https://wa.me/5513974263247?text=Olá!%20Gostaria%20de%20fazer%20um%20orçamento."
+target="_blank">
+💬 Fazer Orçamento
+</a>
+
+</div>
+
+</section>
+
+<section class="cards" id="vantagens">
+
+<div class="card">
+<h3>⚡ Mais Velocidade</h3>
+<p>
+Eliminação de arquivos temporários, processos desnecessários e otimizações para um sistema mais rápido.
+</p>
+</div>
+
+<div class="card">
+<h3>🎮 Mais FPS</h3>
+<p>
+Configurações específicas para melhorar a estabilidade e desempenho em jogos.
+</p>
+</div>
+
+<div class="card">
+<h3>🛡 Sistema Seguro</h3>
+<p>
+Limpeza completa e ajustes sem comprometer a estabilidade do Windows.
+</p>
+</div>
+
+<div class="card">
+<h3>🚀 Performance Máxima</h3>
+<p>
+Seu computador funcionando no máximo potencial de acordo com o hardware.
+</p>
+</div>
+
+</section>
+
+<section class="cta" id="contato">
+
+<h2>Solicite seu orçamento agora!</h2>
+
+<p>
+Atendimento rápido pelo WhatsApp.<br><br>
+
+<span class="numero">CONTATO ABAIXO:</span>
+
+</p>
+
+<a class="btn"
+href="https://wa.me/5513974263247?text=Olá!%20Gostaria%20de%20fazer%20um%20orçamento."
+target="_blank">
+📲 Fazer Orçamento no WhatsApp
+</a>
+
+</section>
+
+<footer>
+
+© 2026 Dustyn Optimizer • Todos os direitos reservados.
+
+</footer>
+
+</body>
+</html>
